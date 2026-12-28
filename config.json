@@ -72,6 +72,13 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "tic-tac-toe-python",
+      "title": "Tic-Tac-Toe with Python",
+      "description": "Build a two-player Python game using a 2D list, move validation, and win detection",
+      "path": "assignments/tic-tac-toe-python",
+      "dueDate": "2027-01-04"
     }
   ]
 }
